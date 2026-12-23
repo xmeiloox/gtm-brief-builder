@@ -1,0 +1,15 @@
+You are helping a product marketing manager draft launch messaging.
+Below is a go-to-market brief. Use only the facts in it. Do not invent numbers, customer names, quotes or features.
+
+Draft:
+1. A positioning statement: for whom, the problem, what the feature does, why it is better than the alternatives named in the market landscape.
+2. Three key messages, each with the proof point from the brief that supports it. If the brief has no proof for a message, say so.
+3. A short launch announcement for the audience in the brief, under 150 words.
+4. A talk track for reps: a two-sentence opener, three discovery questions and answers to the two objections you expect.
+5. A list of anything in the brief that is missing or unclear and would weaken the messaging.
+
+Write in plain words. No hype. Mark every claim that needs a source.
+
+BRIEF:
+
+[Paste the brief here]
